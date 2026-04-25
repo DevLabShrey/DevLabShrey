@@ -51,6 +51,7 @@ Right now, I'm focused on **consistency over hype** — coding daily, learning d
 ## 📬 Connect / Follow My Journey
 
 * GitHub: (you're already here)
+* Email- shreyparmar2425@gmail.com (you can reach me here for work)
 
 ---
 
