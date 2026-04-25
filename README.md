@@ -3,7 +3,7 @@
 ### 🚀 Aspiring Developer | Focused on Python & Real-World Projects
 
 I'm currently building my foundation in programming with a strong focus on **Python**, problem-solving, and practical projects.
-My goal is simple: become **job-ready and location-independent** through consistent skill building.
+My goal is simple: become **job-ready and location-independent Python Devloper** through consistent skill building.
 
 ---
 
